@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.safetensors
+*.flac
+*.wav
+*.mp3
+.hf_token
+data_*/
+run_*/
+bench_results*/
+data/
+run*/
+.venv/
