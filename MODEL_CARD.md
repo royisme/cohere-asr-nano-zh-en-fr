@@ -6,6 +6,7 @@ language:
 license: apache-2.0
 base_model: CohereLabs/cohere-transcribe-2.0-nano
 base_model_relation: finetune
+library_name: transformers
 pipeline_tag: automatic-speech-recognition
 tags:
 - automatic-speech-recognition
